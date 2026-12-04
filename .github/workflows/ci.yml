@@ -20,6 +20,8 @@ concurrency:
 defaults:
   run:
     working-directory: minggu-01/app-sentra
+
+jobs:
   lint-test:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
