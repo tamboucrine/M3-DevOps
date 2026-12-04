@@ -5,3 +5,4 @@ Artefak praktikum mata kuliah DevOps, Politeknik Negeri Batam
 ## Mengerjakan 
 ```bash
 ./setup.sh
+Pipeline dikelola dengan GitHub Actions.
