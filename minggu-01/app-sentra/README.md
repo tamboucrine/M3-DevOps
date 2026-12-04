@@ -6,3 +6,4 @@ Artefak praktikum mata kuliah DevOps, Politeknik Negeri Batam
 ```bash
 ./setup.sh
 Pipeline dikelola dengan GitHub Actions.
+Uji paths-ignore.
